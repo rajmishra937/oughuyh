@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom &amp; Bulk Orders | Neel Kamal - Jaipur Blue Pottery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="brand-name">Neel Kamal</a>
+            <button type="button" id="menu-toggle" class="menu-toggle">Menu</button>
+            <nav id="nav-menu" class="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="shop.html" class="nav-link">Shop</a></li>
+                    <li><a href="story.html" class="nav-link">Our Story</a></li>
+                    <li><a href="workshops.html" class="nav-link">Workshops</a></li>
+                    <li><a href="custom-orders.html" class="nav-link active">Custom Orders</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                    <li><a href="shop.html#cart-section" class="nav-link cart-link">Cart (<span id="nav-cart-count">0</span>)</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-banner">
+            <div class="container">
+                <h1>Custom &amp; Bulk Orders</h1>
+                <p>Bespoke Jaipur Blue Pottery for weddings, corporate gifting, hotels, cafes, and B2B retailers.</p>
+            </div>
+        </section>
+
+        <!-- Examples -->
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title">Popular Bulk Gifting &amp; B2B Ideas</h2>
+                <div class="three-col-grid">
+                    <article class="card">
+                        <img src="images/WhatsApp Image 2026-12-10 at 22.20.11.jpeg" alt="Blue pottery peacock plates for wedding return gifts">
+                        <h3>Wedding Return Gifts</h3>
+                        <p>Hand-painted plates, bowls, or coasters packed in royal gift boxes with custom thank-you tags.</p>
+                    </article>
+                    <article class="card">
+                        <img src="images/WhatsApp Image 2026-12-10 at 22.20.10.jpeg" alt="Blue pottery dinnerware sets for boutique hotels">
+                        <h3>Hotel &amp; Cafe Dinner Sets</h3>
+                        <p>Durable, custom-patterned plates, bowls, and serving platters designed for boutique hospitality.</p>
+                    </article>
+                    <article class="card">
+                        <img src="images/WhatsApp Image 2026-12-10 at 22.20.13.jpeg" alt="Corporate Diwali blue pottery vases and jars">
+                        <h3>Corporate Diwali Gifts</h3>
+                        <p>Memorable, eco-friendly Indian handicraft hampers for clients and employees across India.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bulk Pricing Table -->
+        <section class="section section-cream">
+            <div class="container">
+                <h2 class="section-title">Bulk Pricing Tiers</h2>
+                <table class="pricing-table">
+                    <thead>
+                        <tr>
+                            <th>Order Quantity</th>
+                            <th>Bulk Discount</th>
+                            <th>Custom Packaging</th>
+                            <th>Estimated Delivery</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>10 – 50 Pieces</td>
+                            <td>15% Off Retail</td>
+                            <td>Standard Gift Box</td>
+                            <td>10 – 14 Days</td>
+                        </tr>
+                        <tr>
+                            <td>50 – 200 Pieces</td>
+                            <td>25% Off Retail</td>
+                            <td>Custom Ribbon &amp; Tag</td>
+                            <td>2 – 3 Weeks</td>
+                        </tr>
+                        <tr>
+                            <td>200+ Pieces (B2B)</td>
+                            <td>35% Off Retail</td>
+                            <td>Full Custom Branding</td>
+                            <td>3 – 4 Weeks</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Inquiry Form -->
+        <section class="section">
+            <div class="container narrow-container">
+                <h2 class="section-title">Request a Custom Quote</h2>
+                <form id="custom-order-form" class="card" action="mailto:hello@neelkamalpottery.in">
+                    <div class="form-group">
+                        <label for="co-name">Your Name *</label>
+                        <input type="text" id="co-name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <span>Business / Event Type *</span>
+                        <div class="radio-group">
+                            <label><input type="radio" name="co-type" value="Hotel" checked> Hotel / Cafe</label>
+                            <label><input type="radio" name="co-type" value="Wedding"> Wedding</label>
+                            <label><input type="radio" name="co-type" value="Corporate"> Corporate</label>
+                            <label><input type="radio" name="co-type" value="Personal"> Personal</label>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="co-qty">Estimated Quantity *</label>
+                        <input type="number" id="co-qty" name="quantity" placeholder="e.g. 50" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="co-budget">Approximate Budget (in Rs.)</label>
+                        <input type="text" id="co-budget" name="budget" placeholder="e.g. Rs. 25,000">
+                    </div>
+                    <div class="form-group">
+                        <label for="co-msg">Message / Design Requirements *</label>
+                        <input type="text" id="co-msg" name="message" placeholder="Tell us which products and delivery date you need" required>
+                    </div>
+                    <div class="button-row">
+                        <button type="button" id="co-submit-btn" class="btn btn-primary">Send Inquiry</button>
+                        <a href="https://wa.me/919376120277?text=Hi%20Neel%20Kamal,%20I%20want%20a%20quote%20for%20a%20custom%20bulk%20order." class="btn btn-gold">Get Quote on WhatsApp</a>
+                    </div>
+                    <p id="co-feedback" class="form-feedback"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div>
+                <h2 class="footer-brand">Neel Kamal</h2>
+                <p>Preserving Jaipur's 400-year-old Blue Pottery craft by connecting local artisans directly with homes worldwide.</p>
+            </div>
+            <div>
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="shop.html">Shop Collection</a></li>
+                    <li><a href="story.html">Our Story</a></li>
+                    <li><a href="workshops.html">Book a Workshop</a></li>
+                    <li><a href="custom-orders.html">Custom &amp; Bulk Orders</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Contact Us</h3>
+                <p>Shop No. 42, Johari Bazaar, Jaipur, Rajasthan 302003</p>
+                <p>Phone / WhatsApp: <a href="tel:+919376120277">+91 9376120277</a></p>
+                <p>Email: <a href="mailto:hello@neelkamalpottery.in">hello@neelkamalpottery.in</a></p>
+                <p>Instagram: @neelkamal.bluepottery</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Neel Kamal - Jaipur Blue Pottery. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
